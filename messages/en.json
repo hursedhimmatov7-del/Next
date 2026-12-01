@@ -1,0 +1,41 @@
+{
+  "site": {
+    "name": "Khurshed Khimmatov",
+    "title": "Khurshed Khimmatov | Frontend Developer",
+    "description": "Khurshed Khimmatov’s portfolio. Frontend development, projects, and contact information.",
+    "navigation": "Main navigation",
+    "home": "Home",
+    "projects": "Projects",
+    "contacts": "Contact",
+    "language": "Choose a language"
+  },
+  "home": {
+    "firstName": "Khurshed",
+    "lastName": "Khimmatov",
+    "intro": "I’m a junior frontend developer. I build web interfaces and learn how to turn ideas into working projects.",
+    "projectsLink": "View projects",
+    "contactsLink": "Get in touch",
+    "portrait": "Khurshed Khimmatov in a black suit, with his face obscured by diagonal motion blur",
+    "about": "About me",
+    "education": "I’m finishing a frontend development course at SoftClub Academy. My goal is to become a professional frontend developer, then learn backend development and grow into a full-stack role. I have several larger projects in mind.",
+    "stack": "My stack"
+  },
+  "projects": {
+    "intro": "Three projects that gave me a chance to work on different problems, from organizing teamwork to building a medical website.",
+    "flowlaneCategory": "Task management",
+    "flowlaneDescription": "A service that helps companies assign work to team members and track task statuses.",
+    "debtTitle": "Debt Tracker",
+    "debtCategory": "Finance",
+    "debtDescription": "An application for tracking and managing debts.",
+    "medicalTitle": "Medical Website",
+    "medicalCategory": "Healthcare",
+    "medicalDescription": "A personal website focused on healthcare.",
+    "repository": "GitHub repository",
+    "website": "Visit website"
+  },
+  "contacts": {
+    "intro": "Want to discuss a project, work together, or just say hello? Send me a message or give me a call.",
+    "email": "Email",
+    "phone": "Phone"
+  }
+}

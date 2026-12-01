@@ -1,1 +1,162 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: "Oswald";
+  src: url("/portfolio/oswald.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+}
+
+html {
+  color-scheme: dark;
+  scrollbar-gutter: stable;
+}
+
+::selection {
+  color: #0b0b10;
+  background: #83f8e5;
+}
+
+:focus-visible {
+  outline: 2px solid #83f8e5;
+  outline-offset: 4px;
+}
+
+.hero-shade {
+  background:
+    linear-gradient(0deg, #0b0b10 0%, #0b0b1000 22%),
+    linear-gradient(90deg, #0b0b10e8 0%, #0b0b1090 35%, #0b0b1020 74%, #0b0b1040 100%);
+}
+
+.inner-hero {
+  background:
+    linear-gradient(90deg, #0b0b10 8%, #0b0b10c9 50%, #0b0b1038),
+    url("/portfolio/neo-kyoto.webp") center 40% / cover no-repeat;
+}
+
+.project-art {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  height: 10rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  overflow: hidden;
+  border-bottom: 1px solid #442c39;
+  background: var(--art-background);
+}
+
+.project-art::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(90deg, currentColor 1px, transparent 1px),
+    linear-gradient(currentColor 1px, transparent 1px);
+  background-size: 17px 17px;
+  opacity: 0.13;
+  mask-image: radial-gradient(ellipse, black, transparent 74%);
+  content: "";
+}
+
+.project-art--workflow {
+  color: #83f8e5;
+  --art-background: radial-gradient(ellipse at 50% 70%, #1c4a49, #121420 71%);
+}
+
+.project-art--workflow span {
+  width: 3.25rem;
+  height: 4.5rem;
+  border: 1px solid #83f8e5a1;
+  border-radius: 0.35rem;
+  background:
+    linear-gradient(#83f8e5b0, #83f8e5b0) 0.55rem 0.6rem / 45% 2px no-repeat,
+    linear-gradient(#83f8e553, #83f8e553) center 1.45rem / 68% 0.65rem no-repeat,
+    linear-gradient(#83f8e532, #83f8e532) center 2.4rem / 68% 0.65rem no-repeat,
+    #122b32;
+  box-shadow: 0 0 1.2rem #83f8e51c;
+}
+
+.project-art--workflow span:nth-child(2) {
+  transform: translateY(-0.6rem);
+}
+
+.project-art--workflow span:nth-child(3) {
+  transform: translateY(0.5rem);
+}
+
+.project-art--finance {
+  align-items: flex-end;
+  gap: 0.85rem;
+  padding-bottom: 2.35rem;
+  color: #ff718d;
+  --art-background: radial-gradient(ellipse at 50% 72%, #532237, #1d111c 72%);
+}
+
+.project-art--finance::after {
+  position: absolute;
+  right: calc(50% - 4.25rem);
+  bottom: 2.35rem;
+  left: calc(50% - 4.25rem);
+  height: 1px;
+  background: #ff718d91;
+  content: "";
+}
+
+.project-art--finance span {
+  width: 1.75rem;
+  height: 2.4rem;
+  border: 1px solid #ff718dbd;
+  border-radius: 0.25rem 0.25rem 0 0;
+  background: linear-gradient(#f95b8580, #702a4f58);
+  box-shadow: 0 0 1rem #ff718d42;
+}
+
+.project-art--finance span:nth-child(2) {
+  height: 3.55rem;
+}
+
+.project-art--finance span:nth-child(3) {
+  height: 4.65rem;
+}
+
+.project-art--medical {
+  color: #d6a5ff;
+  --art-background: radial-gradient(ellipse at 50% 55%, #412d68, #181324 70%);
+}
+
+.project-art--medical span {
+  position: absolute;
+  width: 4.1rem;
+  height: 0.95rem;
+  border-radius: 0.25rem;
+  background: #dfb7ff;
+  box-shadow: 0 0 1.4rem #c78cff85;
+}
+
+.project-art--medical span:nth-child(2) {
+  transform: rotate(90deg);
+}
+
+.project-art--medical span:nth-child(3) {
+  width: 5.7rem;
+  height: 5.7rem;
+  border: 1px solid #d6a5ff82;
+  border-radius: 50%;
+  background: none;
+  box-shadow: 0 0 1.6rem #d6a5ff25, inset 0 0 1.2rem #d6a5ff25;
+}
+
+@media (max-width: 63.99rem) {
+  .hero-shade {
+    background:
+      linear-gradient(0deg, #0b0b10 0%, #0b0b1015 45%, #0b0b1055 100%),
+      linear-gradient(90deg, #0b0b10da, #0b0b1070 82%);
+  }
+}
