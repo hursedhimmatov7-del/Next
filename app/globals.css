@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geologica);
+  --color-night: #121214;
+  --color-panel: #1b1b1e;
+  --color-paper: #f1efeb;
+  --color-muted: #a5a29d;
+  --color-line: #303035;
+  --color-sun: #ffc55c;
+}
+
+html {
+  color-scheme: dark;
+  scroll-padding-top: 5rem;
+}
+
+::selection {
+  background: var(--color-sun);
+  color: var(--color-night);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-sun);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
