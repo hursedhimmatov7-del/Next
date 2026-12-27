@@ -36,7 +36,7 @@ export default function Home() {
         </div>
         <div className="relative z-20 mt-10 flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
           <p className="max-w-[230px] text-base leading-[1.2] tracking-[-0.04em]">Strength, cardio and mobility training with a coach who knows your name.</p>
-          <div className="flex flex-col items-start gap-5 sm:items-end sm:text-right"><p className="max-w-[230px] text-base leading-[1.2] tracking-[-0.04em]">Your first session is free. Bring trainers and a bottle of water.</p><Link href="#trial" className="bg-white px-8 py-3.5 font-display text-sm font-medium text-black transition hover:bg-white/80">Book session</Link></div>
+          <div className="flex flex-col items-start gap-5 sm:items-end sm:text-right"><p className="max-w-[230px] text-base leading-[1.2] tracking-[-0.04em]">Your first session is free. Bring trainers and a bottle of water.</p><a href="#trial" className="bg-white px-8 py-3.5 font-display text-sm font-medium text-black transition hover:bg-white/80">Book session</a></div>
         </div>
       </section>
 
