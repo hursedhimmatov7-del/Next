@@ -31,7 +31,7 @@ const Users = () => {
     async function dltuser(id: string) {
         try {
             await axios.delete(`${API}/${id}`)
-            setData(prev => prev.filter(user => user.id !== id))
+            get()
         } catch (error) {
             console.log(error)
         }
